@@ -1,5 +1,7 @@
 # IgniteLeveling
 
+More Paper and Folia plugins from Ignited Studios: https://ignitedstudios.dev/plugins
+
 IgniteLeveling is a plugin that introduces a comprehensive player leveling and statistics system. It tracks various
 player activities, rewards progress, and supports boosters and leaderboards.
 
